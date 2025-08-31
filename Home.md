@@ -6,7 +6,7 @@
 
 ### 序文
 
-Wavelog は、一般的に [LAMP](https://en.wikipedia.org/wiki/LAMP_%28software_bundle%29) と呼ばれる Web サーバー上で動作します。LAMP には、**Linux オペレーティングシステム、**A**pache Web サーバー、**M**ySQL リレーショナルデータベース、**P**HP 言語が含まれています。Wavelog は AMP サービスを使用するインターフェースであるため、LAMP に関する十分な知識やエラーのトラブルシューティングがないと、Wavelog をホスティングする際に苦労する可能性があります。
+Wavelog は、一般的に [LAMP](https://en.wikipedia.org/wiki/LAMP_%28software_bundle%29) と呼ばれる Web サーバー上で動作します。LAMP には、**L**inux オペレーティングシステム、**A**pache Web サーバー、**M**ySQL リレーショナルデータベース、**P**HP 言語が含まれています。Wavelog は AMP サービスを使用するインターフェースであるため、LAMP に関する十分な知識やエラーのトラブルシューティングがないと、Wavelog をホスティングする際に苦労する可能性があります。
 
 LAMP の管理と Wavelog のアップデートをホスティング会社が管理するホスティングオプションは、少額の費用でご利用いただけます。
 * **インストールガイド**
