@@ -10,7 +10,7 @@ Wavelog は、一般的に [LAMP](https://en.wikipedia.org/wiki/LAMP_%28software
 
 LAMP の管理と Wavelog のアップデートをホスティング会社が管理するホスティングオプションは、少額の費用でご利用いただけます。
 * **インストールガイド**
-    * [Linuxサーバーへのインストール](https://github.com/jg3hlx/wavelog/wiki/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+    * [Linuxサーバーへのインストール](https://github.com/jg3hlx/wavelog/wiki/Installation)
     * [Windowsサーバーへのインストール](https://github.com/wavelog/Wavelog/wiki/Installation-on-Windows-Server-(WAMP))
     * [Diet Piを使用したRaspberry Piへのインストール](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
     * [FreeBSDサーバーへのインストール](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-FreeBSD-Server)
