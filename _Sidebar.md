@@ -2,7 +2,7 @@
 ## インストール
 * [Linux サーバーへのインストール](https://github.com/jg3hlx/wavelog/wiki/Installation)
     * [Diet Pi を使用した Raspberry Pi](https://github.com/jg3hlx/Wavelog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
-    * [推奨される cron ジョブと cronmanager](https://github.com/wavelog/wavelog/wiki/Recommended-Cron-Jobs-and-Cronmanager)
+    * [推奨される cron ジョブと cronmanager](https://github.com/jg3hlx/wavelog/wiki/Recommended-Cron-Jobs-and-Cronmanager)
     * [[Web サーバーの構成]]
 * [Windows サーバーへのインストール](https://github.com/jg3hlx/Wavelog/wiki/Installation-on-Windows-Server-(WAMP))
 * [Docker 経由のインストール](https://github.com/jg3hlx/Wavelog/wiki/Installation-via-Docker)
