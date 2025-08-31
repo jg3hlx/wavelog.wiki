@@ -1,5 +1,5 @@
 # 【Diet Pi Distro を使用した Raspberry Pi へのインストール】
-## DietPi のインストールと Wavelog のインストール要件
+## DietPi のインストールと Wavelog のインストール要
 
 Wavelog は Raspberry Pi Zero W、Raspberry Pi 3、4B でテストされています。Linux のインストール方法に記載されている通常の方法でインストールできます。DietPi ディストリビューションを使用すると、多くのインストール手順を自動化できます。
 
