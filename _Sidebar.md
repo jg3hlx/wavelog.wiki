@@ -1,6 +1,6 @@
 # 目次
 ## インストール
-* [Linux サーバーへのインストール](https://github.com/wavelog/Wavelog/wiki/Installation)
+* [Linux サーバーへのインストール](https://github.com/jg3hlx/wavelog/wiki/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
     * [Diet Pi を使用した Raspberry Pi](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
     * [[推奨される cron ジョブと cronmanager]]
     * [[Web サーバーの構成]]
