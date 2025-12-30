@@ -70,8 +70,8 @@
 * [クラブステーション]概要](https://github.com/jg3hlx/wavelog/wiki/Clubstations)
 
 ## トラブルシューティング
-* [テーマに関する問題]
-* [移行はロックされています]
+* [[テーマに関する問題]]
+* [[移行はロックされています]]
 * [ADIFインポートの問題](https://github.com/jg3hlx/wavelog/wiki/ADIF-file-can't-be-imported)
 * [エラーログ](https://github.com/jg3hlx/wavelog/wiki/Error-logging)
 * [LoTWに関するよくある質問](https://github.com/jg3hlx/wavelog/wiki/Logbook-of-The-World-(LoTW))
