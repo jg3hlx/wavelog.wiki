@@ -76,5 +76,6 @@ LAMP の管理と Wavelog のアップデートをホスティング会社が管
 * [RESTハードウェアインターフェース](https://github.com/jg3hlx/Wavelog/wiki/Remote-Interfaces)
 
 ## FAQ (よくある質問)
-* [ADIFファイルをインポートできません](ADIF-file-can't-be-imported)
-* [エラーログを有効にする](Error-logging)
+* [ADIFファイルをインポートできません](https://github.com/jg3hlx/wavelog/wiki/ADIF-file-can't-be-imported)
+* [エラーログを有効にする](https://github.com/jg3hlx/wavelog/wiki/Error-logging)
+* [Logbook-of-The-World-(LoTW)](https://github.com/jg3hlx/wavelog/wiki/Logbook-of-The-World-(LoTW))
