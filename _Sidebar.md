@@ -70,10 +70,16 @@
 * [クラブステーション]概要](https://github.com/jg3hlx/wavelog/wiki/Clubstations)
 
 ## トラブルシューティング
-* [テーマに関する問題]()
-* [移行はロックされています]()
+* [テーマに関する問題]
+* [移行はロックされています]
+* [ADIFインポートの問題](https://github.com/jg3hlx/wavelog/wiki/ADIF-file-can't-be-imported)
+* [エラーログ](https://github.com/jg3hlx/wavelog/wiki/Error-logging)
+* [LoTWに関するよくある質問](https://github.com/jg3hlx/wavelog/wiki/Logbook-of-The-World-(LoTW))
+* [P12ファイルのアップロード](https://github.com/jg3hlx/wavelog/wiki/LoTW-P12-file-%E2%80%90-Not-possible-to-upload)
 
 ## 開発者向け情報
-* [開発ノート]()
+* [開発ノート](https://github.com/jg3hlx/wavelog/wiki/Development-Notes)
+* [KML Files](https://github.com/jg3hlx/wavelog/wiki/KML-Files)
+* [APIs](https://github.com/jg3hlx/wavelog/wiki/API)
 * [翻訳]()
 * [ライセンス](https://github.com/jg3hlx/Wavelog/blob/master/LICENSE)
