@@ -57,6 +57,7 @@ LAMP の管理と Wavelog のアップデートをホスティング会社が管
 * [[クイック検索]]
 * [QRB計算機](https://github.com/jg3hlx/Wavelog/wiki/QRB-Calculator-(V2-only))
 * [[テーマ]]
+* [Winkey](https://github.com/jg3hlx/wavelog/wiki/Winkey)
 
 ## ログブック/コールブック統合
 * [コールブック (HamQTH、QRZ) 統合](https://github.com/jg3hlx/Wavelog/wiki/Callsign-Lookup)
