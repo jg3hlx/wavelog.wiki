@@ -1,6 +1,6 @@
 # Wavelog Wiki へようこそ！
 ## Wavelog の概要
-[「Wavelog とは何か？ それ以外に何か？」についての簡単な概要](https://github.com/wavelog/wavelog/wiki/Wavelog-at-a-glance)
+[「Wavelog とは何か？ それ以外に何か？」についての簡単な概要](https://github.com/jg3hlx/wavelog/wiki/Wavelog-at-a-glance)
 
 ## ユーザーガイド
 
@@ -11,16 +11,16 @@ Wavelog は、一般的に [LAMP](https://en.wikipedia.org/wiki/LAMP_%28software
 LAMP の管理と Wavelog のアップデートをホスティング会社が管理するホスティングオプションは、少額の費用でご利用いただけます。
 * **インストールガイド**
     * [Linuxサーバーへのインストール](https://github.com/jg3hlx/wavelog/wiki/Installation)
-    * [Windowsサーバーへのインストール](https://github.com/wavelog/Wavelog/wiki/Installation-on-Windows-Server-(WAMP))
-    * [Diet Piを使用したRaspberry Piへのインストール](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
-    * [FreeBSDサーバーへのインストール](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-FreeBSD-Server)
-    * [OpenBSDサーバーへのインストール](https://github.com/wavelog/Wavelog/wiki/Installation-on-an-OpenBSD-Server)
-    * [ Docker](https://github.com/wavelog/wavelog/wiki/Installation-via-Docker)
+    * [Windowsサーバーへのインストール](https://github.com/jg3hlx/Wavelog/wiki/Installation-on-Windows-Server-(WAMP))
+    * [Diet Piを使用したRaspberry Piへのインストール](https://github.com/jg3hlx/Wavelog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
+    * [FreeBSDサーバーへのインストール](https://github.com/jg3hlx/Wavelog/wiki/Installation-on-a-FreeBSD-Server)
+    * [OpenBSDサーバーへのインストール](https://github.com/jg3hlx/Wavelog/wiki/Installation-on-an-OpenBSD-Server)
+    * [ Docker](https://github.com/jg3hlx/wavelog/wiki/Installation-via-Docker)
 
-* [アップデート](https://github.com/wavelog/Wavelog/wiki/Updating)
-* [ヒントとコツ](https://github.com/wavelog/Wavelog/wiki/Hints-&-Tips)
+* [アップデート](https://github.com/jg3hlx/Wavelog/wiki/Updating)
+* [ヒントとコツ](https://github.com/jg3hlx/Wavelog/wiki/Hints-&-Tips)
 * **設定**
-    * [wavelog.php の設定](https://github.com/wavelog/Wavelog/wiki/Wavelog.php-Configuration-File)
+    * [wavelog.php の設定](https://github.com/jg3hlx/Wavelog/wiki/Wavelog.php-Configuration-File)
     * [[推奨される cron ジョブと cronmanager]]
 * **管理**
     * [[認証]]
@@ -32,12 +32,12 @@ LAMP の管理と Wavelog のアップデートをホスティング会社が管
 * **ユーザードロップダウン**
     * [[API]]
     * [[ステーションプロファイル]]
-        * [さらに詳しくステーションプロファイル](https://github.com/wavelog/wavelog/wiki/Station-Profiles---Locations.-a-deeper-look)
+        * [さらに詳しくステーションプロファイル](https://github.com/jg3hlx/wavelog/wiki/Station-Profiles---Locations.-a-deeper-look)
     * [[QSOモード]]
     * [[コンテスト]]
-    * [無線インターフェース](https://github.com/wavelog/Wavelog/wiki/Radio-Interface)
+    * [無線インターフェース](https://github.com/jg3hlx/Wavelog/wiki/Radio-Interface)
     * [[ADIFインポート/エクスポート]]
-    * [Logbook of The World](https://github.com/wavelog/Wavelog/wiki/LoTW-Import-&-Export-Documentation)
+    * [Logbook of The World](https://github.com/jg3hlx/Wavelog/wiki/LoTW-Import-&-Export-Documentation)
     * [[eQSL]]
     * [[OQRS (オンラインQSLリクエストシステム)]]
     * [[リクエストされたQSLを印刷]]
@@ -55,15 +55,15 @@ LAMP の管理と Wavelog のアップデートをホスティング会社が管
 * [[検索]]
 * [[ラベル印刷]]
 * [[クイック検索]]
-* [QRB計算機](https://github.com/wavelog/Wavelog/wiki/QRB-Calculator-(V2-only))
+* [QRB計算機](https://github.com/jg3hlx/Wavelog/wiki/QRB-Calculator-(V2-only))
 * [[テーマ]]
 
 ## ログブック/コールブック統合
-* [コールブック (HamQTH、QRZ) 統合](https://github.com/wavelog/Wavelog/wiki/Callsign-Lookup)
-* [クラブログ統合](https://github.com/wavelog/Wavelog/wiki/Setup-Club-Log-Integration)
-* [QRZログブック](https://github.com/wavelog/Wavelog/wiki/QRZ-Logbook-Synchronisation)
-* [HRDLOG.net](https://github.com/wavelog/Wavelog/wiki/HRDLOG.net)
-* [サードパーティ製ツール](https://github.com/wavelog/Wavelog/wiki/Third-Party-Tools)
+* [コールブック (HamQTH、QRZ) 統合](https://github.com/jg3hlx/Wavelog/wiki/Callsign-Lookup)
+* [クラブログ統合](https://github.com/jg3hlx/Wavelog/wiki/Setup-Club-Log-Integration)
+* [QRZログブック](https://github.com/jg3hlx/Wavelog/wiki/QRZ-Logbook-Synchronisation)
+* [HRDLOG.net](https://github.com/jg3hlx/Wavelog/wiki/HRDLOG.net)
+* [サードパーティ製ツール](https://github.com/jg3hlx/Wavelog/wiki/Third-Party-Tools)
 
 ## 開発者向け情報
 
@@ -73,7 +73,7 @@ LAMP の管理と Wavelog のアップデートをホスティング会社が管
     * [[API]]
 
 ### 今後の開発予定
-* [RESTハードウェアインターフェース](https://github.com/wavelog/Wavelog/wiki/Remote-Interfaces)
+* [RESTハードウェアインターフェース](https://github.com/jg3hlx/Wavelog/wiki/Remote-Interfaces)
 
 ## FAQ (よくある質問)
 * [ADIFファイルをインポートできません](ADIF-file-can't-be-imported)
